@@ -1,0 +1,9 @@
+__pycache__/
+.DS_Store
+/videos/
+/node_modules/
+/dist/
+/.npm-cache/
+
+/.reference-prompts.json
+/.reference-prompts-*.tmp

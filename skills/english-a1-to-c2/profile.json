@@ -1,0 +1,12 @@
+{
+  "artifact": false,
+  "motionReference": true,
+  "portrait": true,
+  "defaultFormat": "vertical",
+  "presenterSource": "assets/video/presenter.mp4",
+  "musicBed": "atlasaudio-background-happy-562628.mp3",
+  "soundEffects": ["wrong.wav", "Tick @AliDesign2022.wav", "bubble_1.mp3"],
+  "palette": "Warm cream #F3EEE8 with a peach-tinted vignette, cards #FFFDF8 and ink #2E2A3A. Butter #F6D57A, mint #9FD8C3, sky #9CC3EA, peach #F4B8A0 and lavender #B9A7E3 color the clay.",
+  "typography": "Heavy system sans-serif for sentence-case phrases and CEFR badges. Match the sample’s short, high-contrast cards.",
+  "fonts": []
+}

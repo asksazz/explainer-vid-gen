@@ -1,0 +1,310 @@
+{
+  "analysisNote": "Tags combine filenames, embedded metadata, and decoded waveform timing. Cue offsets are approximate alignment points, not trim boundaries.",
+  "effects": [
+    {
+      "file": "cash sound.mp3",
+      "durationSeconds": 3.187,
+      "tags": [
+        "cash",
+        "transaction",
+        "money",
+        "accent"
+      ],
+      "sceneUse": "Mark a sale, payment, or monetary total.",
+      "firstProminentCueSeconds": 0.48
+    },
+    {
+      "file": "Clock Tick @AliDesign2022.mp3",
+      "durationSeconds": 60.349,
+      "tags": [
+        "clock",
+        "tick",
+        "repeating",
+        "tension"
+      ],
+      "sceneUse": "Use a short excerpt under a timed challenge or passage of time.",
+      "firstProminentCueSeconds": 0.14
+    },
+    {
+      "file": "Digital Click - 1.mp3",
+      "durationSeconds": 0.579,
+      "tags": [
+        "ui",
+        "click",
+        "selection"
+      ],
+      "sceneUse": "Accent a visible toggle or selection.",
+      "firstProminentCueSeconds": 0.22
+    },
+    {
+      "file": "Digital Click - 3.mp3",
+      "durationSeconds": 0.459,
+      "tags": [
+        "ui",
+        "click",
+        "selection"
+      ],
+      "sceneUse": "Accent a quick menu or button selection.",
+      "firstProminentCueSeconds": 0.22
+    },
+    {
+      "file": "Digital Click - 7.mp3",
+      "durationSeconds": 0.435,
+      "tags": [
+        "ui",
+        "click",
+        "double-transient"
+      ],
+      "sceneUse": "Use when a control visibly changes in two steps.",
+      "firstProminentCueSeconds": 0.1
+    },
+    {
+      "file": "Digital Click - 8.mp3",
+      "durationSeconds": 0.363,
+      "tags": [
+        "ui",
+        "click",
+        "selection"
+      ],
+      "sceneUse": "Mark a precise control change or node activation.",
+      "firstProminentCueSeconds": 0.12
+    },
+    {
+      "file": "Enter & Back @AliDesign2022.wav",
+      "durationSeconds": 0.076,
+      "tags": [
+        "ui",
+        "navigation",
+        "tap"
+      ],
+      "sceneUse": "Mark a panel entry or back action."
+    },
+    {
+      "file": "Gears  2.wav",
+      "durationSeconds": 2.151,
+      "tags": [
+        "mechanical",
+        "gear",
+        "transient"
+      ],
+      "sceneUse": "Accent a gear engagement or mechanism change.",
+      "firstProminentCueSeconds": 1.42
+    },
+    {
+      "file": "Glittering Clink 02.wav",
+      "durationSeconds": 2.0,
+      "tags": [
+        "clink",
+        "accent",
+        "reveal"
+      ],
+      "sceneUse": "Accent a small object reveal or a highlight."
+    },
+    {
+      "file": "Home @AliDesign2022.wav",
+      "durationSeconds": 1.07,
+      "tags": [
+        "ui",
+        "navigation",
+        "transition"
+      ],
+      "sceneUse": "Mark a return to the home screen or a scene reset.",
+      "firstProminentCueSeconds": 0.04
+    },
+    {
+      "file": "Keyboard - 4.mp3",
+      "durationSeconds": 1.731,
+      "tags": [
+        "keyboard",
+        "typing",
+        "sequence"
+      ],
+      "sceneUse": "Sync with several characters or lines appearing.",
+      "firstProminentCueSeconds": 0.1
+    },
+    {
+      "file": "Klick @AliDesign2022.wav",
+      "durationSeconds": 0.007,
+      "tags": [
+        "click",
+        "ui",
+        "micro-cue"
+      ],
+      "sceneUse": "Use as a very short tick for a small interface action."
+    },
+    {
+      "file": "Mouse Click Sound @AliDesign2022.mp3",
+      "durationSeconds": 3.065,
+      "tags": [
+        "mouse",
+        "click",
+        "selection"
+      ],
+      "sceneUse": "Align the click transient with a visible pointer click.",
+      "firstProminentCueSeconds": 1.02
+    },
+    {
+      "file": "Paper Flip 1 @AliDesign2022.wav",
+      "durationSeconds": 0.934,
+      "tags": [
+        "paper",
+        "page-turn",
+        "document",
+        "reveal"
+      ],
+      "sceneUse": "Sync with a page turn or a document sliding into view.",
+      "firstProminentCueSeconds": 0.12
+    },
+    {
+      "file": "Playful_cartoon_quiz_#3-1788435438979.wav",
+      "durationSeconds": 1.0,
+      "tags": [
+        "quiz",
+        "playful",
+        "feedback",
+        "incorrect"
+      ],
+      "sceneUse": "Use for playful quiz feedback or an incorrect answer."
+    },
+    {
+      "file": "Pop @AliDesign2022.mp3",
+      "durationSeconds": 1.741,
+      "tags": [
+        "pop",
+        "accent",
+        "reveal"
+      ],
+      "sceneUse": "Accent a label, icon, or badge appearing.",
+      "firstProminentCueSeconds": 0.58
+    },
+    {
+      "file": "Success Sound Effect.mp3",
+      "durationSeconds": 1.498,
+      "tags": [
+        "success",
+        "confirmation",
+        "payment"
+      ],
+      "sceneUse": "Mark a confirmed payment or completed transaction.",
+      "firstProminentCueSeconds": 0.06
+    },
+    {
+      "file": "This One @AliDesign2022.wav",
+      "durationSeconds": 0.092,
+      "tags": [
+        "transient",
+        "micro-cue",
+        "accent"
+      ],
+      "sceneUse": "Audition as a short accent for a pick, tap, or small reveal."
+    },
+    {
+      "file": "Three-beep_quiz_coun_#2-1788435657716.wav",
+      "durationSeconds": 3.0,
+      "tags": [
+        "countdown",
+        "quiz",
+        "bleep",
+        "sequence"
+      ],
+      "sceneUse": "Sync the sequence to a quiz timer before an answer reveal."
+    },
+    {
+      "file": "Tick @AliDesign2022.wav",
+      "durationSeconds": 0.012,
+      "tags": [
+        "tick",
+        "micro-cue",
+        "accent"
+      ],
+      "sceneUse": "Use one short tick for a single beat or increment."
+    },
+    {
+      "file": "gaming mouse click @AliDesign2022.mp3",
+      "durationSeconds": 3.065,
+      "tags": [
+        "mouse",
+        "click",
+        "selection"
+      ],
+      "sceneUse": "Align the click transient with a visible pointer click.",
+      "firstProminentCueSeconds": 1.02,
+      "duplicateOf": "Mouse Click Sound @AliDesign2022.mp3"
+    },
+    {
+      "file": "middle gear.wav",
+      "durationSeconds": 0.717,
+      "tags": [
+        "mechanical",
+        "gear",
+        "movement"
+      ],
+      "sceneUse": "Use for a sustained gear movement or parts shifting.",
+      "firstProminentCueSeconds": 0.04
+    },
+    {
+      "file": "mixkit-clock-countdown-bleeps-916.wav",
+      "durationSeconds": 5.0,
+      "tags": [
+        "countdown",
+        "clock",
+        "bleep",
+        "sequence"
+      ],
+      "sceneUse": "Sync the bleeps to on-screen timer steps and let the final cue land."
+    },
+    {
+      "file": "mixkit-long-pop-2358.wav",
+      "durationSeconds": 0.479,
+      "tags": [
+        "pop",
+        "accent",
+        "reveal"
+      ],
+      "sceneUse": "Accent a callout, card, or comparison result arriving.",
+      "firstProminentCueSeconds": 0.02
+    },
+    {
+      "file": "mixkit-simple-countdown-922.wav",
+      "durationSeconds": 6.5,
+      "tags": [
+        "countdown",
+        "timer",
+        "sequence"
+      ],
+      "sceneUse": "Use with an on-screen countdown and align visible ticks to the audio."
+    },
+    {
+      "file": "success.wav",
+      "durationSeconds": 1.0,
+      "tags": [
+        "success",
+        "correct",
+        "confirmation"
+      ],
+      "sceneUse": "Mark a correct answer or confirmed result."
+    },
+    {
+      "file": "wrong 2.wav",
+      "durationSeconds": 1.0,
+      "tags": [
+        "incorrect",
+        "quiz",
+        "feedback",
+        "playful"
+      ],
+      "sceneUse": "Mark a wrong answer in a light quiz sequence.",
+      "duplicateOf": "Playful_cartoon_quiz_#3-1788435438979.wav"
+    },
+    {
+      "file": "wrong.wav",
+      "durationSeconds": 2.0,
+      "tags": [
+        "incorrect",
+        "quiz",
+        "feedback"
+      ],
+      "sceneUse": "Mark an incorrect choice or failed check."
+    }
+  ]
+}
