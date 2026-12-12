@@ -1,0 +1,53 @@
+{
+  "tracks": [
+    {
+      "file": "monume-breaking-news-547918.mp3",
+      "title": "Breaking News",
+      "tempoBpmApprox": 160,
+      "halfTimeBpmApprox": 80,
+      "durationSeconds": 84,
+      "integratedLufs": -13.3,
+      "loudnessRangeLu": 6.0,
+      "tags": ["urgent", "brisk", "news", "tech-update", "editorial", "reveal"],
+      "videoTypes": ["Breaking news", "Fast tech updates", "Split-screen editorial shorts"],
+      "sceneUses": ["Opening hook", "First full-screen cut", "Rapid evidence montage"],
+      "mixNote": "Use a short opening cue or duck beneath narration after the hook."
+    },
+    {
+      "file": "orvien-electronic-corporate-612068.mp3",
+      "title": "Electronic Corporate",
+      "tempoBpmApprox": 105,
+      "durationSeconds": 182,
+      "integratedLufs": -13.9,
+      "loudnessRangeLu": 6.3,
+      "tags": ["steady", "electronic", "corporate", "tutorial", "product-demo", "narration-bed"],
+      "videoTypes": ["Product walkthroughs", "Tutorials", "Business explainers"],
+      "sceneUses": ["Narrated walkthrough", "Feature comparison", "Closing recap"],
+      "mixNote": "Keep the bed low and steady throughout longer spoken passages."
+    },
+    {
+      "file": "Punch Deck - Neon Underworld.mp3",
+      "title": "Neon Underworld",
+      "tempoBpmApprox": 95,
+      "durationSeconds": 253,
+      "integratedLufs": -10.8,
+      "loudnessRangeLu": 7.6,
+      "tags": ["dark", "futuristic", "bass-driven", "suspense", "cyber", "technical"],
+      "videoTypes": ["AI and infrastructure explainers", "Cybersecurity stories", "Futuristic product reveals"],
+      "sceneUses": ["System diagram reveal", "Tension build", "Dark motion-graphics sequence"],
+      "mixNote": "Use a quieter section or duck substantially under dense narration."
+    },
+    {
+      "file": "Arthur Vyncke - The Uprising.mp3",
+      "title": "The Uprising",
+      "tempoBpmApprox": 98,
+      "durationSeconds": 395,
+      "integratedLufs": -10.5,
+      "loudnessRangeLu": 8.6,
+      "tags": ["dramatic", "cinematic", "build", "high-stakes", "montage", "climax"],
+      "videoTypes": ["Documentary explainers", "High-stakes stories", "Milestone or launch recaps"],
+      "sceneUses": ["Escalation montage", "Turning point", "Climactic reveal"],
+      "mixNote": "Save louder passages for visual-only beats and automate gain around dialogue."
+    }
+  ]
+}
