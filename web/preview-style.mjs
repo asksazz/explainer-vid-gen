@@ -1,3 +1,4 @@
+import englishClayCutouts from '../skills/english-clay-cutouts/profile.json' with { type: 'json' };
 import englishA1ToC2 from '../skills/english-a1-to-c2/profile.json' with { type: 'json' };
 
 const archivo = ['Archivo.ttf', 'archivo-OFL.txt'];
@@ -5,6 +6,7 @@ const courier = ['CourierPrime-Regular.ttf', 'CourierPrime-Bold.ttf', 'courierpr
 const kalam = ['Kalam-Regular.ttf', 'Kalam-Bold.ttf', 'kalam-OFL.txt'];
 
 export const previewStyles = {
+  'english-clay-cutouts': englishClayCutouts,
   'english-a1-to-c2': englishA1ToC2,
   'split-screen-editorial': {
     artifact: false,

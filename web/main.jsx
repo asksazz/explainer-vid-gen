@@ -5,7 +5,7 @@ import { previewStyles } from './preview-style.mjs';
 import './studio.css';
 
 const previewOrder = [
-  'english-a1-to-c2',
+  'english-clay-cutouts', 'english-a1-to-c2',
   'paper-cut-out', 'stickman-explainer', 'generative-particles', 'documentary-collage',
   'kinetic-typography', 'map-journey', 'soft-3d-clay', 'liquid-glass',
   'whiteboard-doodle', 'data-story', 'isometric-line-art', 'comic-panels',

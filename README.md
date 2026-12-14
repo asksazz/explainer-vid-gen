@@ -24,6 +24,17 @@ The web app discovers visual skills in `skills/` when you load the page. For a b
 
 The built-in styles use the original templates and setting substitutions from the linked artifact. `npm run sync:reference` downloads the templates into an ignored local cache. The local agent prompt uses the app's production brief with output paths, chapter handoffs, and embedded art direction. Built-in styles also copy the reference frame to `assets/visuals/style-reference.webp` and bundle fonts and licenses under `assets/visuals/fonts/` as applicable. Custom styles use the local production brief as `prompt.md`.
 
+### English Clay Cutouts
+
+Choose **English Clay Cutouts** for the portrait style used in [Don't Always Say “Bye”!](public/previews/english-clay-cutouts.mp4). Enter the headline and phrases in speaking order, then add the new recording as `assets/video/presenter.mp4` in the generated project. Select **Approve storyboard first** to review the title and scenes before animation.
+
+The [visual skill](skills/english-clay-cutouts/SKILL.md) covers cutout entrances, clay acting, moving speech bubbles, paper lettering and music 30 dB below speech. The sample and enabled audio assets travel with each project. The generator prepares a brief for the production agent.
+
+```sh
+python3 -m studio new greetings --style english-clay-cutouts --topic "Three ways to greet a friend" --storyboard-first
+python3 -m studio prompt greetings --save
+```
+
 ### English A1 to C2
 
 Choose **English A1 to C2** to preview the finished portrait sample and create a presenter-led lesson. The preset defaults to portrait and direct production. Enter the new lesson brief, create the project, and add the talking-head recording as `assets/video/presenter.mp4`. With the default audio settings, the recording supplies the narration and sets the runtime. The generated project includes the reference video, still, music and sound effects, and a topic-specific prompt.

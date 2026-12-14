@@ -1,0 +1,14 @@
+{
+  "artifact": false,
+  "motionReference": true,
+  "portrait": true,
+  "defaultFormat": "vertical",
+  "presenterSource": "assets/video/presenter.mp4",
+  "musicBed": "atlasaudio-background-happy-562628.mp3",
+  "musicBelowDialogueDb": 30,
+  "soundEffects": ["juniorsoundays-ui-sound-73-527841.mp3", "bubble_1.mp3"],
+  "hierarchy": "Stack a two-line cut-paper title, a phrase bubble pointing to its speaker, a clay scene and a white-outlined presenter cutout that reaches the bottom edge.",
+  "palette": "Cream #F3EEE8 with peach edges, charcoal #302B39 and warm white #FFFDF5. Alternate butter, mint, sky, peach and lavender for speech bubbles. Use vermilion #CD3D2B, green #277B64, berry #BC405F, blue #39629D and yellow #F4C454 for title letters.",
+  "typography": "Heavy uppercase tiles, condensed display lettering and individually tilted mixed-type paper cutouts. Use a bold system sans serif for sentence-case speech bubbles.",
+  "fonts": []
+}

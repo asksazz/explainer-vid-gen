@@ -30,7 +30,7 @@ export function buildPrompt(brief, style, folder) {
     ? 'When separate voiceover is disabled, retain the supplied presenter clip’s synced dialogue during the opening hook. Continue with visuals and short labels after the cut.'
     : 'When voiceover is disabled, omit spoken audio and narration-specific controls.';
   const musicInstruction = presenter && reference?.musicBed
-    ? `Use the bundled \`assets/audio/${reference.musicBed}\` or a track explicitly supplied for the lesson. Measure the music and dialogue over the resolved runtime and mix music 20 dB below dialogue on average, with short fades. Omit it when music is disabled.`
+    ? `Use the bundled \`assets/audio/${reference.musicBed}\` or a track explicitly supplied for the lesson. Measure the music and dialogue over the resolved runtime and mix music ${reference.musicBelowDialogueDb ?? 20} dB below dialogue on average, with short fades. Omit it when music is disabled.`
     : reference?.musicBed
     ? `Use the supplied original instrumental loop at \`assets/audio/${reference.musicBed}\` when background music is enabled. Loop it on a bar boundary, duck it beneath presenter dialogue or narration, and fade it at the end. Include it in the export mix. Omit it when music is disabled.`
     : 'When enabled, create an original, understated music bed, for example using Web Audio. Mix it beneath the voiceover and include it in the export. Keep the mix clear and leave breathing room around important lines. Omit this layer when disabled.';
@@ -125,7 +125,7 @@ Build around a question, mechanism, comparison, or cause-and-effect story suited
 - **Motion design:** Show changes of state, relationships, and causality with movement. Let important changes remain on screen long enough to read.
 - **Educational value:** Use specific objects, charts, diagrams, annotations, or worked examples where they clarify the subject. Aim for several meaningful learning points and scale the number to the runtime.
 
-${presenter ? 'Use the spoken hook, clay stage, level bubbles, and phrase cards for the visual hierarchy.' : 'Use a concise headline, a central visual, and supporting labels where useful.'} Give labels room and contrast. Keep narration and on-screen copy complementary, and preserve comprehension when muted.
+${reference?.hierarchy ?? (presenter ? 'Use the spoken hook, clay stage, level bubbles, and phrase cards for the visual hierarchy.' : 'Use a concise headline, a central visual, and supporting labels where useful.')} Give labels room and contrast. Keep narration and on-screen copy complementary, and preserve comprehension when muted.
 
 ---
 
